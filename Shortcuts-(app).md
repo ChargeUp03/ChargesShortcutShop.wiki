@@ -10,7 +10,7 @@ Light icon used in iOS 26
 
 Dark icon used in iOS 26
 
-<img width="100" height="auto" border-radius: "22.37%" alt="Shortcuts icon used in iOS 12 through 15" src="https://github.com/user-attachments/assets/757853f5-d3f7-42f1-9539-8ec1ffaa6dd4" />
+<img width="100" height="auto" alt="Shortcuts icon used in iOS 12 through 15" src="https://github.com/user-attachments/assets/757853f5-d3f7-42f1-9539-8ec1ffaa6dd4" />
 
 Icon used in iOS 12 through 18
 
