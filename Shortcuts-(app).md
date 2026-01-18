@@ -3,7 +3,8 @@ Shortcuts is a scripting app available for iOS, iPadOS, macOS, watchOS, and visi
 
 # Icon
 <img width="191" height="191" alt="IMG_0195-removebg-preview" src="https://github.com/user-attachments/assets/3e3940d3-86f7-4f54-885b-5e29e2088eba" />
-_Light icon used in iOS 26_
+
+Light icon used in iOS 26
 
 # History
 Shortcuts was formerly known as Workflow. Workflow was created by DeskConnect, Inc., and released in 2014 for iOS 8. A year later, it received an Apple Design Award for integration. On March 22nd, 2017, Workflow was acquired by Apple and made free. They also changes some service providers and closed submissions to the gallery.
