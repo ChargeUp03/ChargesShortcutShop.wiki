@@ -1,7 +1,7 @@
 # Overview
 Shortcuts is a scripting app available for iOS, iPadOS, macOS, watchOS, and visionOS that allows users to build and share shortcuts and automations. Shortcuts has deep, system-level integration. They can be activated in many ways, including from the Home Screen, Control Center, Lock Screen, widget, Share Sheet, in-app, or via Siri. Some shortcuts can also control other devices. Certain actions may be exclusive to specific devices (such as iPhone 15 and newer for Apple Intelligence). Apps can add their own actions to Shortcuts as well.
 
-# Icon
+# Icons
 <img width="100" height="auto" alt="Light version of Shortcuts icon used in iOS 26" src="https://github.com/user-attachments/assets/3e3940d3-86f7-4f54-885b-5e29e2088eba" />
 
 Light icon used in iOS 26
